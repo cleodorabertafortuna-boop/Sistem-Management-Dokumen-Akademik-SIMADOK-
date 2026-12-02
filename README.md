@@ -32,31 +32,35 @@ Menampilkan halaman utama aplikasi sebagai pusat informasi dan navigasi pengelol
 
 Menampilkan halaman pengelolaan dokumen akademik yang digunakan untuk melihat dan mengatur dokumen.
 
-![Manajemen Dokumen](./screenshots/manajemen-dokumen.png)
+<img width="1919" height="1031" alt="image" src="https://github.com/user-attachments/assets/7e7c62e7-257e-47b3-a7c6-c3dd5806cdfa" />
+
 
 ### 3. Upload Dokumen
 
 Menampilkan fitur pengunggahan dokumen untuk mempermudah penyimpanan dan pengarsipan dokumen akademik.
 
-![Upload Dokumen](./screenshots/upload-dokumen.png)
+<img width="1919" height="1035" alt="image" src="https://github.com/user-attachments/assets/b637d9f2-9f7c-4699-8758-16759d22ed1b" />
 
 ### 4. Generate Surat PDF
 
 Menampilkan proses atau hasil pembuatan surat akademik dalam format PDF.
 
-![Generate Surat PDF](./screenshots/generate-surat.png)
+<img width="1919" height="969" alt="image" src="https://github.com/user-attachments/assets/4fc6963d-0573-496e-928a-808ab641ddcd" />
+<img width="1898" height="969" alt="image" src="https://github.com/user-attachments/assets/99d3f2ec-2aae-4481-b76b-40871f1a76bf" />
+
 
 ### 5. Peminjaman Dokumen
 
 Menampilkan fitur alur peminjaman dokumen untuk mendukung proses administrasi dan pengelolaan peminjaman.
 
-![Peminjaman Dokumen](./screenshots/peminjaman-dokumen.png)
+<img width="1910" height="989" alt="image" src="https://github.com/user-attachments/assets/5489d4b6-38d1-4d75-84ba-de003a868c2f" />
 
 ### 6. Login dan Hak Akses Pengguna
 
 Menampilkan halaman login atau pengelolaan akses pengguna berdasarkan peran masing-masing.
 
-![Login SIMADOK](./screenshots/login.png)
+<img width="1919" height="974" alt="image" src="https://github.com/user-attachments/assets/66ff74e0-a627-4b01-b27a-202ebc048e4d" />
+
 
 ## Cara Menjalankan
 
@@ -169,13 +173,17 @@ Aplikasi SIMADOK siap dijalankan secara lokal.
 
 Aplikasi SIMADOK dapat diakses melalui tautan demo berikut:
 
-**[Demo Live SIMADOK](GANTI_DENGAN_URL_DEMO_AKTIF)**
 
+https://simadok.tefarpl.my.id/
+
+Admin 
+email:admin@smkn5surakarta.sch.id
+password: admin123
 ## Portofolio Lengkap
 
 Informasi lebih lanjut mengenai pengembangan aplikasi SIMADOK, termasuk dokumentasi project, Jurnal Keputusan, proses pengembangan, dan hasil penilaian industri dapat dilihat melalui Edusoft Portfolio.
 
-**[Lihat SIMADOK di Edusoft Portfolio](GANTI_DENGAN_URL_PORTFOLIO_SIMADOK)**
+https://buktikarya.id/contributors/cleodora-berta-fortuna)](https://buktikarya.id/contributors/cleodora-berta-fortuna
 
 ---
 
